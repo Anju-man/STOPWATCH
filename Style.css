@@ -1,0 +1,13 @@
+:root{
+  --bg:#0b84ff; --fg:#ffffff; --muted:#f4f7fb;
+}
+html,body{height:100%;margin:0;font-family:system-ui,Segoe UI,Roboto,Arial;}
+body{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,var(--muted),#ffffff);color:#111}
+main{width:360px;max-width:92vw;padding:24px;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+h1{margin:0 0 8px 0;text-align:center}
+.display{font-feature-settings:"tnum";font-variant-numeric:tabular-nums;font-size:28px;text-align:center;padding:12px 0;margin-bottom:12px}
+.controls{display:flex;gap:8px;margin-bottom:12px}
+.controls button{flex:1;padding:10px;border:0;border-radius:8px;background:var(--bg);color:var(--fg);font-weight:600}
+.controls button[disabled]{opacity:.45;background:#ccc;color:#666}
+section{max-height:180px;overflow:auto}
+ol{padding-left:18px;margin:0}
